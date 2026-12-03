@@ -1,1 +1,5 @@
 .ipynb_checkpoints
+# Generated data: rebuild with utils/ohc_cmems.py and utils/era5_arco_fluxes.py
+data/ocean_heat_content/
+data/era5_arco/
+data/energy_budget.nc
